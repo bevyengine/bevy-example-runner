@@ -1,0 +1,360 @@
+3D Rendering/occlusion_culling - 177.92311
+UI (User Interface)/display_and_visibility - 227.5879
+UI (User Interface)/overflow_transform - 92.64601
+Gizmos/axes - 173.09685
+UI (User Interface)/font_query - 66.24292
+UI (User Interface)/gradients - 78.3963
+Assets/hot_asset_reloading - 96.77688
+3D Rendering/auto_exposure - 313.40817
+ECS (Entity Component System)/entity_disabling - 59.177082
+UI (User Interface)/ime_support - 57.749977
+2D Rendering/mesh2d - 45.321247
+3D Rendering/vertex_colors - 121.67632
+Picking/draggable_slider - 50.22832
+Camera/pan_orbit_camera_minimal - 210.99045
+Diagnostics/custom_diagnostic - 3.7386708
+Gizmos/anchored_text_gizmos - 51.20766
+Assets/asset_loading - 16.175055
+2D Rendering/mesh2d_alpha_mode - 12.978823
+UI (User Interface)/letter_spacing - 9.430159
+2D Rendering/dynamic_mip_generation - 18.44058
+Usage/clipboard - 11.695835
+Shaders/compute_mesh - 34.13612
+Assets/embedded_asset - 11.751078
+UI (User Interface)/system_fonts - 17.139545
+Games/breakout - 13.255503
+ECS (Entity Component System)/state_scoped - 10.218281
+Animation/morph_targets - 81.67064
+Animation/animation_masks - 99.57865
+Games/alien_cake_addict - 218.40141
+Shaders Advanced/fullscreen_material - 126.34862
+UI (User Interface)/text_debug - 88.688065
+glTF/gltf_skinned_mesh - 72.57678
+Camera/pan_orbit_camera_cad - 1175.5525
+ECS (Entity Component System)/one_shot_systems - 55.346786
+Games/mines - 52.818165
+Shaders/shader_defs - 11.391907
+Usage/debug_frustum_culling - 66.88418
+Audio/spatial_audio_2d - 13.460464
+3D Rendering/lighting - 172.40396
+Input/keyboard_input_events - 3.2850895
+ECS (Entity Component System)/contiguous_query - 3.0916836
+UI (User Interface)/directional_navigation - 11.592928
+Animation/animated_mesh_control - 60.865723
+Animation/blend_graph - 28.652779
+UI (User Interface)/text_background_colors - 12.065072
+Input/mouse_input - 3.5348864
+ECS (Entity Component System)/fixed_timestep - 3.568078
+3D Rendering/order_independent_transparency - 149.4527
+UI (User Interface)/anchor_layout - 150.20631
+3D Rendering/orthographic - 112.09758
+UI (User Interface)/ui_drag_and_drop - 94.361084
+3D Rendering/skybox - 752.71564
+Input/mouse_input_events - 3.5453873
+3D Rendering/spherical_area_lights - 319.64215
+3D Rendering/lines - 73.7046
+Shaders/extended_material - 97.56604
+Transforms/translation - 73.74667
+Audio/audio - 2.7539713
+Camera/camera_orbit - 84.72218
+Input/mouse_grab - 2.7083693
+3D Rendering/decal - 308.57504
+Usage/context_menu - 60.73001
+Input/keyboard_modifiers - 2.7193608
+Gizmos/3d_gizmos - 43.076675
+UI (User Interface)/box_shadow - 15.595573
+UI (User Interface)/ui_scaling - 11.344954
+Shaders/sprite_material - 14.557326
+UI (User Interface)/z_index - 10.834266
+Shaders/pipeline_constants - 13.466849
+3D Rendering/mirror - 49.40175
+3D Rendering/blur - 274.91364
+UI (User Interface)/ui_transform - 16.140162
+3D Rendering/anisotropy - 134.15945
+Window/custom_cursor_image - 65.80147
+Transforms/scale - 62.300457
+Window/framepace - 115.50549
+Shaders/gpu_component_array_buffer - 59.352097
+3D Rendering/blend_modes - 249.75502
+2D Rendering/pixel_grid_snap - 90.14494
+Camera/2d_screen_shake - 76.20468
+Shaders/shader_material_screenspace_texture - 109.65519
+Animation/eased_motion - 49.24771
+2D Rendering/cpu_draw - 12.11549
+Assets/custom_asset_reader - 12.240448
+2D Rendering/sprite_slice - 15.185447
+2D Rendering/move_sprite - 11.983267
+2D Rendering/mesh2d_manual - 11.608159
+State/states - 9.187575
+UI (User Interface)/feathers_gallery - 17.688135
+UI (User Interface)/feathers_dock - 15.786719
+Movement/physics_in_fixed_timestep - 148.00298
+Shaders/shader_material_bindless - 70.59028
+3D Rendering/rotate_environment_map - 198.80713
+3D Rendering/generate_custom_mesh - 96.84791
+glTF/query_gltf_primitives - 74.59615
+Shaders/animate_shader - 68.93084
+UI (User Interface)/ghost_nodes - 55.355423
+2D Rendering/sprite - 52.456112
+Assets/asset_processing - 3.7528646
+UI (User Interface)/ui_material - 58.48788
+Input/char_input_events - 3.620965
+Shaders/automatic_instancing - 1337.588
+Time/timers - 3.6541295
+State/computed_states - 44.867348
+2D Rendering/multi_window_text - 110.528435
+Shaders/custom_render_phase - 101.49273
+UI (User Interface)/overflow_clip_margin - 100.9805
+UI (User Interface)/directional_navigation_overrides - 71.66494
+UI (User Interface)/headless_split_pane - 84.44389
+Camera/2d_on_ui - 181.00002
+UI (User Interface)/window_fallthrough - 44.749542
+Input/gamepad_input - 3.649414
+UI (User Interface)/font_variations - 47.199986
+ECS (Entity Component System)/observers - 115.894325
+Window/window_resizing - 43.713165
+Shaders/gpu_readback - 4.126725
+Shaders Advanced/manual_material - 69.82506
+Audio/play_sound_effect - 46.164017
+UI (User Interface)/standard_widgets - 46.07914
+3D Rendering/anti_aliasing - 916.5501
+UI (User Interface)/headless_tabs - 105.47128
+3D Rendering/parallax_mapping - 320.32162
+Assets/custom_asset_loader - 3.822739
+UI (User Interface)/render_ui_to_texture - 127.68817
+3D Rendering/two_passes - 256.68933
+Application/render_recovery - 126.19892
+ECS (Entity Component System)/nondeterministic_system_order - 3.7461832
+Transforms/3d_rotation - 63.647118
+Gizmos/text_gizmos_font - 49.028927
+Input/touch_input - 3.6244648
+2D Rendering/text2d - 68.52352
+Shaders/custom_vertex_attribute - 63.053074
+UI (User Interface)/text_wrap_debug - 281.5149
+Animation/animated_mesh - 264.04755
+UI (User Interface)/text - 65.40676
+2D Rendering/rotation - 58.517338
+Shaders/array_texture - 76.01924
+2D Rendering/sprite_sheet - 51.83098
+Dev tools/schedule_data - 3.7937331
+3D Rendering/visibility_range - 608.90533
+2D Rendering/tilemap_chunk_orientation - 64.52225
+3D Rendering/bloom_3d - 399.41556
+ECS (Entity Component System)/message - 2.7764084
+glTF/edit_material_on_gltf - 193.59811
+ECS (Entity Component System)/hierarchy - 56.791794
+Animation/animated_ui - 49.939663
+Audio/audio_control - 70.87946
+Animation/color_animation - 50.81912
+UI (User Interface)/fixed_node - 66.12229
+Assets/custom_asset - 52.135406
+Gizmos/transform_gizmo - 259.97522
+UI (User Interface)/tab_navigation - 73.94823
+Dev tools/remote_inspector - 60.07293
+3D Rendering/ssao - 937.4536
+Window/scale_factor_override - 14.300901
+3D Rendering/wireframe - 102.77334
+Application/return_after_run - 3.6117384
+Scene/bsn - 42.67076
+State/custom_transitions - 44.48199
+Picking/sprite_picking - 47.806534
+ECS (Entity Component System)/fallible_params - 52.5747
+UI (User Interface)/overflow - 111.839584
+Dev tools/fps_overlay - 60.324593
+Application/thread_pool_resources - 2.6749907
+2D Rendering/sprite_scale - 66.47775
+ECS (Entity Component System)/removal_detection - 54.663513
+2D Rendering/texture_atlas - 64.33252
+2D Rendering/transparency_2d - 56.53417
+Application/logs - 43.421394
+UI (User Interface)/transparency_ui - 46.198425
+Dev tools/local_inspector - 207.51846
+Reflection/reflection_types - 3.5967906
+UI (User Interface)/stacked_gradients - 116.36347
+ECS (Entity Component System)/hotpatching_systems - 43.763935
+Application/drag_and_drop - 3.6225052
+Picking/simple_picking - 113.305664
+Shaders/render_depth_to_texture - 80.72853
+glTF/load_gltf - 216.46584
+UI (User Interface)/generic_font_families - 72.39836
+3D Rendering/animated_material - 96.734856
+UI (User Interface)/font_weights - 56.329052
+ECS (Entity Component System)/delayed_commands - 67.56845
+Camera/pan_camera_controller - 61.11989
+glTF/gltf_extension_blend_graph - 268.98474
+2D Rendering/2d_shapes - 49.32414
+3D Rendering/irradiance_volumes - 235.1767
+3D Rendering/split_screen - 183.37634
+3D Rendering/solari - 1040.915
+Scene/world_serialization - 156.43343
+Diagnostics/enabling_disabling_diagnostic - 2.329495
+Reflection/reflection - 2.081679
+3D Rendering/3d_shapes - 290.67654
+UI (User Interface)/ui_texture_slice_flip_and_tile - 65.778885
+UI (User Interface)/strikethrough_and_underline - 67.401405
+UI (User Interface)/multiline_text_input - 67.99281
+3D Rendering/specular_tint - 221.69843
+Camera/custom_projection - 104.463295
+UI (User Interface)/grid - 106.48138
+UI (User Interface)/multiple_text_inputs - 103.450676
+2D Rendering/sprite_flipping - 54.855877
+Application/log_layers_ecs - 62.20396
+2D Rendering/2d_viewport_to_world - 70.73659
+Tools/gamepad_viewer - 65.75243
+Window/window_drag_move - 83.99484
+3D Rendering/render_to_texture - 172.60863
+Shaders/texture_binding_array - 77.95627
+Reflection/serialization - 2.709595
+Assets/asset_decompression - 65.16552
+Math/bounding_2d - 64.542145
+Shaders/custom_shader_instancing - 79.32142
+Async Tasks/external_source_external_thread - 52.503166
+Window/clear_color - 47.981815
+Audio/decodable - 2.7682438
+2D Rendering/bloom_2d - 275.28198
+Window/screenshot - 135.23878
+UI (User Interface)/ui_texture_slice - 53.31888
+UI (User Interface)/image_node_resizing - 229.44362
+UI (User Interface)/dock - 105.44412
+ECS (Entity Component System)/generic_system - 2.7874498
+Usage/character_creation - 68.60088
+glTF/gltf_extension_mesh_2d - 52.593037
+Transforms/transform - 105.247604
+3D Rendering/parenting - 85.46622
+Shaders/specialized_mesh_pipeline - 75.24214
+2D Rendering/mesh2d_arcs - 64.97246
+3D Rendering/rect_light - 215.99893
+ECS (Entity Component System)/extraction - 2.514622
+UI (User Interface)/overflow_debug - 73.27478
+2D Rendering/wireframe_2d - 61.583572
+3D Rendering/camera_sub_view - 315.50037
+Reflection/auto_register_static - 2.7534301
+Picking/custom_hit_data - 250.34612
+Input/keyboard_input - 2.7560627
+Gizmos/2d_text_gizmos - 142.21321
+Animation/animated_mesh_events - 315.49567
+2D Rendering/mesh2d_vertex_color_texture - 59.755184
+Animation/easing_functions - 78.196625
+UI (User Interface)/button - 57.256596
+2D Rendering/tilemap_chunk - 61.612427
+Shaders/custom_post_processing - 125.37045
+3D Rendering/shadow_biases - 230.80878
+3D Rendering/3d_scene - 116.82495
+Window/transparent_window - 58.13149
+Assets/asset_saving_with_subassets - 57.596592
+Assets/alter_mesh - 78.16426
+3D Rendering/clustered_decals - 103.1491
+Application/persisting_window_settings - 48.554256
+UI (User Interface)/scroll - 13.387648
+3D Rendering/mixed_lighting - 69.25097
+UI (User Interface)/size_constraints - 18.601305
+UI (User Interface)/vertical_slider - 10.222548
+Shaders/shader_material_2d_bindless - 10.188338
+3D Rendering/shadow_caster_receiver - 77.41642
+3D Rendering/pbr - 81.89133
+Time/virtual_time - 14.100586
+glTF/load_gltf_extras - 16.432737
+Application/settings - 10.661417
+ECS (Entity Component System)/change_detection - 3.4491024
+State/sub_states - 10.574091
+Transforms/align - 75.8032
+Shaders/custom_phase_item - 11.706701
+Tools/scene_viewer - 97.565865
+Shaders/storage_buffer - 11.814063
+UI (User Interface)/font_atlas_debug - 11.27779
+3D Rendering/texture - 22.048609
+Math/custom_primitives - 19.018059
+UI (User Interface)/image_node - 57.162365
+Camera/free_camera_controller - 220.04759
+UI (User Interface)/flex_layout - 176.4732
+UI (User Interface)/text_input - 55.906384
+Application/plugin_group - 2.1547768
+Picking/debug_picking - 133.90134
+Assets/extra_asset_source - 54.218315
+Assets/repeated_texture - 106.03937
+Window/multiple_windows - 207.71085
+UI (User Interface)/standard_widgets_observers - 46.551853
+Math/cubic_splines - 55.0363
+Gizmos/3d_text_gizmos - 67.32124
+2D Rendering/rotate_to_cursor - 52.050964
+Assets/asset_settings - 49.826538
+Games/loading_screen - 91.858604
+Gizmos/2d_gizmos - 68.829414
+Picking/dragdrop_picking - 63.48388
+UI (User Interface)/editable_text_filter - 45.19425
+ECS (Entity Component System)/run_conditions - 3.9739356
+Math/random_sampling - 308.9997
+UI (User Interface)/ui_texture_atlas - 63.107777
+ECS (Entity Component System)/parallel_query - 59.485
+Math/smooth_follow - 163.99548
+Animation/custom_skinned_mesh - 96.24604
+glTF/update_gltf_scene - 279.0512
+Shaders/extended_material_bindless - 96.28974
+Picking/mesh_picking - 245.84894
+Animation/animated_transform - 75.60002
+UI (User Interface)/virtual_keyboard - 75.70935
+3D Rendering/atmospheric_fog - 985.8622
+Input/gamepad_input_events - 2.643237
+2D Rendering/mesh2d_repeated_texture - 62.306828
+Shaders/shader_prepass - 151.59094
+Application/empty_defaults - 2.2816525
+Camera/projection_zoom - 156.97023
+2D Rendering/sprite_animation - 63.707874
+3D Rendering/light_textures - 310.50247
+2D Rendering/sprite_tile - 59.479595
+UI (User Interface)/drag_to_scroll - 13.202272
+Window/low_power - 9.471751
+Games/contributors - 66.78111
+Math/render_primitives - 12.851666
+UI (User Interface)/viewport_node - 25.98759
+Assets/asset_saving - 14.971196
+UI (User Interface)/feathers_number_input - 13.822249
+3D Rendering/clearcoat - 68.87965
+3D Rendering/3d_viewport_to_world - 19.507936
+Animation/animation_events - 73.16579
+Assets/alter_sprite - 70.85117
+UI (User Interface)/headless_tree - 112.152664
+Shaders/shader_material_2d - 54.27712
+3D Rendering/mesh_ray_cast - 378.5621
+UI (User Interface)/borders - 134.14592
+Async Tasks/async_compute - 101.12014
+3D Rendering/lightmaps - 150.25922
+Audio/pitch - 3.5025628
+Usage/cooldown - 55.70029
+Camera/first_person_view_model - 323.57416
+Dev tools/infinite_grid - 79.135735
+Shaders/compute_shader_game_of_life - 103.5954
+UI (User Interface)/feathers_counter - 105.87327
+Assets/web_asset - 58.507076
+3D Rendering/transparency_3d - 188.45636
+Shaders Advanced/deferred_raymarch - 979.3017
+UI (User Interface)/inline_image - 69.19442
+Camera/2d_top_down_camera - 264.2824
+Assets/generated_assets - 117.584206
+Diagnostics/log_diagnostics - 123.25082
+Dev tools/infinite_grid_2d - 65.784355
+UI (User Interface)/scrollbars - 103.86234
+3D Rendering/clustered_decal_maps - 249.90552
+Dev tools/diagnostics_overlay - 75.954056
+UI (User Interface)/ui_target_camera - 267.3156
+Async Tasks/async_channel_pattern - 201.94804
+Application/plugin - 3.3991551
+Reflection/mutation_by_reflection - 71.166565
+ECS (Entity Component System)/component_hooks - 2.3283415
+Gizmos/light_gizmos - 145.41544
+3D Rendering/pcss - 248.87155
+Input/touch_input_events - 2.3232627
+Shaders/shader_material - 80.76635
+Application/log_layers - 2.1757874
+Audio/soundtrack - 2.2499042
+Audio/spatial_audio_3d - 75.023674
+3D Rendering/reflection_probes - 259.1105
+Assets/compressed_image_saver - 309.741
+glTF/custom_gltf_vertex_attribute - 49.83837
+ECS (Entity Component System)/iter_combinations - 102.25616
+3D Rendering/depth_of_field - 947.3782
+Reflection/generic_reflection - 2.800216
+Input/gamepad_rumble - 2.7870715
+Games/desk_toy - 59.99796
+Games/game_menu - 68.87398
+UI (User Interface)/ui_texture_atlas_slice - 59.672634
