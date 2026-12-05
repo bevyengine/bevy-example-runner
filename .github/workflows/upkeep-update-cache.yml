@@ -11,7 +11,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [ubuntu-24.04, macos-26, windows-2025]
+        os: [ubuntu-26.04, macos-26, windows-2025]
 
     steps:
       - name: Checkout Bevy main branch
@@ -85,7 +85,7 @@ jobs:
 
   build-apt-cache:
     name: Build apt Cache
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
 
     steps:
       # prepare the date - used to rebuild the cache daily to catch new versions
@@ -102,7 +102,7 @@ jobs:
           DEBIAN_FRONTEND=noninteractive sudo apt-get install --no-install-recommends -yq \
             libgl1-mesa-dri mesa-vulkan-drivers
           rm -rf ~/apt-cache; mkdir ~/apt-cache
-          for package in libgbm1 libgl1-mesa-dri libglx-mesa0 mesa-libgallium libdisplay-info1 mesa-vulkan-drivers; do
+          for package in libgbm1 libgl1-mesa-dri libglx-mesa0 mesa-libgallium libdisplay-info3 mesa-vulkan-drivers; do
               echo $package
               dpkg -L $package | while IFS= read -r f; do if test -f "$f"; then echo "$f"; fi; done | xargs -d '\n' cp --parents --target-directory ~/apt-cache/
           done
